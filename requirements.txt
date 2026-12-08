@@ -1,0 +1,5 @@
+python-telegram-bot
+httpx
+PyMuPDF
+python-dotenv
+google-genai
