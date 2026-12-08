@@ -1,5 +1,0 @@
-python-telegram-bot
-httpx
-PyMuPDF
-Pillow
-python-dotenv
