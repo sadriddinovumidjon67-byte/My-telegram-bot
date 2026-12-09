@@ -1,7 +1,0 @@
-python-telegram-bot==21.10
-httpx>=0.27.2,<1.0
-python-dotenv>=1.0.1,<2.0
-Pillow>=10.4.0,<13.0
-opencv-python-headless>=4.10.0.84,<5.0
-numpy>=1.26.4,<3.0
-PyMuPDF>=1.24.10,<2.0
