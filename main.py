@@ -1746,17 +1746,21 @@ async def safe_edit_message(
     text,
     reply_markup=None,
 ):
-
     try:
-
-        await message.edit_text(
-            text,
-            parse_mode=ParseMode.HTML,
-            reply_markup=reply_markup,
-        )
+        if hasattr(message, "edit_message_text"):
+            await message.edit_message_text(
+                text,
+                parse_mode=ParseMode.HTML,
+                reply_markup=reply_markup,
+            )
+        else:
+            await message.edit_text(
+                text,
+                parse_mode=ParseMode.HTML,
+                reply_markup=reply_markup,
+            )
 
     except Exception:
-
         log.exception(
             "Status message edit failed."
         )
